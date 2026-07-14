@@ -49,8 +49,8 @@ do
 
     email=$(echo "$email" | tr '[:upper:]' '[:lower:]')
 
-    domain=$(echo "$email" | cut -d'@' -f2)
-
+    #domain=$(echo "$email" | cut -d'@' -f2)
+    #domain=$(echo "$email" | awk -F'@' '{print $2}')
     echo "$fname,$lname,$fullname,$email,$phone,$domain" >> "$temp"
 
     formatted=$((formatted+1))
